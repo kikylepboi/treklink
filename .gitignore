@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.gradle/
+local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/

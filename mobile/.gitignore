@@ -1,0 +1,18 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Folder platform dihasilkan ulang oleh setup.sh
+/android/
+/ios/
+/web/
+/linux/
+/macos/
+/windows/
+
+*.iml
+.idea/
+.vscode/
